@@ -6,12 +6,24 @@ datasource db {
     provider = "postgresql"
 }
 
+model Auth {
+  Id                 String    @id @default(uuid()) @db.Uuid
+  Password           String    @db.VarChar(64)
+  IpAddress          String
+  FkUserId           String    @db.Uuid @unique
+  LoginBrowser       String
+  CurrentToken       String?   @db.VarChar(256)
+  LastTokenRefreshed DateTime? @db.Timestamptz()
+  User               User      @relation(fields: [FkUserId], references: [Id])
+}
+
 model User {
-  Id String @id @default(uuid()) @db.Uuid
-  Name String 
-  Country String
-  State String
-  Street String
-  Zipcode String @db.VarChar(5)
+  Id          String @id @default(uuid()) @db.Uuid
+  Name        String
+  Country     String
+  State       String
+  Street      String
+  Zipcode     String @db.VarChar(5)
   PhoneNumber String
+  Auth        Auth?
 }

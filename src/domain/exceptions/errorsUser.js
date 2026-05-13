@@ -18,6 +18,15 @@ class ErrorUser {
       []
     );
   }
+
+  USerAlreadyExists() {
+    return new ErrorHandler(
+      409,
+      "User Validator",
+      "The user already exists",
+      []
+    );
+  }
 }
 
 export default new ErrorUser();

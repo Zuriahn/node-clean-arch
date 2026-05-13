@@ -1,4 +1,4 @@
-import IAddress from "../valueObjects/address.jd";
+import IAddress from "../valueObjects/address.js";
 import IPhoneNumber from "../valueObjects/phoneNumber.js";
 import IUserId from "../valueObjects/userId.js";
 

@@ -25,7 +25,6 @@ class UserRepository {
 
     /**
      * 
-     * @param {IUserId} id 
      * @returns {Promise<UserDto[]>}
      */
     async GetAllAsync() {
@@ -40,7 +39,7 @@ class UserRepository {
     async GetByIdAsync(id) {
         return await this.#prismaClient.user.findUnique({
             where: {
-                Id: id.value
+                Id: id.Value
             }
         });
     }

@@ -10,7 +10,7 @@
  * @class
  * @implements {IAddress}
  */
-class Address {
+export default new class Address {
   Country;
   State;
   Street;
@@ -53,5 +53,3 @@ class Address {
     return `${this.Country}, ${this.State}, ${this.Street}, ${this.Zipcode}`;
   }
 }
-
-export default new Address('MX', 'JA', 'Tlaquepaque', '45500');

@@ -9,7 +9,7 @@ import { randomUUID } from "crypto";
  * @class
  * @implements {IUserId}
  */
-class UserId {
+export default class UserId {
   /** @private @readonly */
   #value;
 
@@ -35,5 +35,3 @@ class UserId {
     return this.#value;
   }
 }
-
-export default new UserId();

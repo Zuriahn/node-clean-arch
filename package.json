@@ -9,28 +9,33 @@
   "scripts": {
     "dev": "nodemon src/index.js",
     "start": "src/index.js",
-    "execute-prisma-migration": "npx prisma migrate dev --schema=./src/infrastructure/persistence/schema.prisma"
+    "migrate-prisma": "npx prisma migrate dev --schema=./src/infrastructure/persistence/schema.prisma",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:file": "vitest run"
   },
   "devDependencies": {
     "@types/express": "^5.0.6",
     "@types/node": "^25.7.0",
     "@types/pg": "^8.20.0",
-    "jest": "^30.4.2",
     "morgan": "^1.10.1",
     "nodemon": "^3.1.14",
     "prisma": "^7.8.0",
     "tsx": "^4.21.0",
-    "typescript": "^6.0.3"
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.6"
   },
   "dependencies": {
     "@prisma/adapter-pg": "^7.8.0",
     "@prisma/client": "^7.8.0",
     "axios": "^1.16.0",
+    "bcrypt": "^6.0.0",
     "cors": "^2.8.6",
     "dayjs": "^1.11.20",
     "dotenv": "^17.4.2",
     "express": "^5.2.1",
     "express-validator": "^7.3.2",
+    "jsonwebtoken": "^9.0.3",
     "pg": "^8.20.0"
   }
 }

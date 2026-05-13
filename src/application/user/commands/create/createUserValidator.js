@@ -49,6 +49,14 @@ const bodyValidator = checkSchema({
       errorMessage: "Type incorrect",
     },
   },
+  Password: {
+    exists: {
+      errorMessage: "Field required",
+    },
+    notEmpty: {
+      errorMessage: "Field required",
+    },
+  },
 });
 
 export default bodyValidator;

@@ -7,7 +7,7 @@
  * @class
  * @implements {IPhoneNumber}
  */
-class PhoneNumber {
+export default class PhoneNumber {
   Value;
 
   #regex = /^\+?52\s?(\d{2,3})\s?\d{4}\s?\d{4}$/;
@@ -31,5 +31,3 @@ class PhoneNumber {
     return new PhoneNumber(value);
   }
 }
-
-export default new PhoneNumber('+33 3639 6474');
